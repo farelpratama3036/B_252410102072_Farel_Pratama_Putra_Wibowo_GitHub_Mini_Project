@@ -15,7 +15,10 @@
 </head>
 <body>
     <nav>
-        <strong>Garuda-Hub</strong>
+        <strong>Garuda-Hub</strong
+        @auth
+            <a href="{{ route('projects.index') }}">Proyek</a>
+        @endauth
         @auth
             <span>{{ auth()->user()->name }} ({{ auth()->user()->role }})</span>
             <form method="POST" action="{{ route('logout') }}" style="margin-left:auto">
